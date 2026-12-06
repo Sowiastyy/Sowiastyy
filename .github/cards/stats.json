@@ -6,13 +6,13 @@
       "26.3"
     ],
     "modrinth": 258,
-    "curseforge": 227
+    "curseforge": 229
   },
   "fleet": {
     "stars": 2,
     "forks": 1,
     "releases": 64,
-    "downloads": 232,
+    "downloads": 265,
     "latest": "v0.2.49"
   },
   "nomads": {
