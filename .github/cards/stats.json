@@ -1,19 +1,19 @@
 {
   "headlab": {
-    "followers": 5,
+    "followers": 6,
     "mc": [
       "1.20.2",
       "26.3"
     ],
-    "modrinth": 279,
-    "curseforge": 230
+    "modrinth": 283,
+    "curseforge": 231
   },
   "fleet": {
     "stars": 2,
     "forks": 1,
-    "releases": 64,
-    "downloads": 265,
-    "latest": "v0.2.49"
+    "releases": 65,
+    "downloads": 269,
+    "latest": "v0.2.50"
   },
   "nomads": {
     "players": 0
