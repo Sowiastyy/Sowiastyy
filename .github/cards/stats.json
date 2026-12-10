@@ -5,15 +5,15 @@
       "1.20.2",
       "26.3"
     ],
-    "modrinth": 284,
-    "curseforge": 231
+    "modrinth": 296,
+    "curseforge": 234
   },
   "fleet": {
     "stars": 2,
     "forks": 1,
-    "releases": 65,
-    "downloads": 269,
-    "latest": "v0.2.50"
+    "releases": 66,
+    "downloads": 273,
+    "latest": "v0.2.51"
   },
   "nomads": {
     "players": 0
