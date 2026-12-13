@@ -5,7 +5,7 @@
       "1.20.2",
       "26.3"
     ],
-    "modrinth": 301,
+    "modrinth": 308,
     "curseforge": 239
   },
   "fleet": {
@@ -16,6 +16,6 @@
     "latest": "v0.2.51"
   },
   "nomads": {
-    "players": 1
+    "players": 0
   }
 }
